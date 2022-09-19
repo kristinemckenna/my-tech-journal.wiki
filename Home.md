@@ -1,8 +1,8 @@
 ## Week 4 
 Labs
 
-Week Notes
-* Week 4 notes
+Notes
+* [Week 4 Notes](https://github.com/kristinemckenna/my-tech-jounal/wiki/Week-4-Notes)
 
 Tech Journal (cool commands, tools, etc.) 
 * Notes
