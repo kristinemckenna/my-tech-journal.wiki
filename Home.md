@@ -1,8 +1,8 @@
-## Week 4 
-Labs
+## Tech Journal 
 
-Week Notes
+Notes
 * [Week 4](https://github.com/kristinemckenna/my-tech-jounal/wiki/Week-4-Notes)
 
-Tech Journal (cool commands, tools, etc.) 
-* [Notes](https://github.com/kristinemckenna/my-tech-jounal/wiki/Tech-Journal-Notes)
+## Courses
+* SYS-140
+* SEC-110
