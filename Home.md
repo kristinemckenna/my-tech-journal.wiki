@@ -5,4 +5,4 @@ Notes
 
 ## Courses
 * [SYS-140](https://github.com/kristinemckenna/my-tech-jounal/wiki/SYS-140)
-* SEC-110
+* [SEC-110](https://github.com/kristinemckenna/my-tech-jounal/wiki/SEC-110)
