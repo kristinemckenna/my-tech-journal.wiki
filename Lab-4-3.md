@@ -18,7 +18,9 @@ Router --> "Config" tab --> Save NVRAM
 Power off router from "Physical" tab
 Click the power button again to turn it back on
 Use fast-forward button to get links back 
-Check router to make sure the Interface IP addresses are still there                                    
+Check router to make sure the Interface IP addresses are still there      
+
+Use simulation mode to analyze packet traffic between devices                                            
 
 ### Problems I faced: 
 
