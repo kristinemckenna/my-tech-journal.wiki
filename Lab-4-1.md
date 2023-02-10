@@ -1,5 +1,7 @@
 ### Observing ARP in Packet Tracer                
-                           
+
+In this lab, we used Packet Tracer to create a simulated network comprised of 4 PCs and 1 Switch. After pinging the computers to each other, we analyzed the address table of the switch and ARP tables of the PCs.                 
+
 ### **Commands used:**
 
 In PC Command Prompt:          
