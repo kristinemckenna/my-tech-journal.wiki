@@ -10,4 +10,4 @@ To set the gateway for a workstation in Packet Tracer, click on the PC, click on
 
 **How do you enter simulation mode in Packet Tracer?**                                  
 
-**How do you set which types of packets you want to see in Simulation Mode? **                               
+**How do you set which types of packets you want to see in Simulation Mode?**                               
