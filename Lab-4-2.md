@@ -1,6 +1,6 @@
 ### Simple Routing Lab
 
-In this lab, we configured the IP addresses, subnet masks, and default gateway addresses of devices in a simulated environment to successfully ping amongst PCs (connected with a multilayer switch) across different networks.
+In this lab, we configured the IP addresses, subnet masks, and default gateway addresses of devices in a simulated environment to successfully ping amongst PCs (connected with a multilayer switch) across different networks and observed the traffic of the pings.
 
 ### **Commands used:**          
 "ping X.X.X.X" - to ping between PCs
