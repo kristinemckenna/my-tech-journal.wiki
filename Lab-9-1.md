@@ -1,5 +1,5 @@
 # Summary:   
-
+In this lab, we configured static routes in a network that contained a handful of subnets. We configured the static routes for 3 different routers. After inputting the subnets, we were then able to successfully test connectivity across the networks.
 # Commands used:  
 
 # Important steps:
