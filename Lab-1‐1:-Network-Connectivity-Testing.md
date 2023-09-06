@@ -5,6 +5,6 @@
 # Commands
 ipconfig:                                                                                                                 
 ipconfig /all:                                                                                               
-traceroute:                                                                                 
+tracert:                                                                                 
 nslookup:                                                                                          
 # Instructions
