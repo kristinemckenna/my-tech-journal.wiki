@@ -22,7 +22,7 @@ _In Router CLI (Admin Mode):_
 - Save NVRAM
 - Power Router off from Physical tab
 - Power Router back on
-- Interface configuration(s) 
+- Interface configuration(s) should still be there
 
 **Connecting Switch to Router:**     
                                                                    
