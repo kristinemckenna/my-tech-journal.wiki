@@ -9,7 +9,7 @@
 
 **ping X.X.X.X :** sends packets to test connectivity between devices
 
-_ In Router CLI (Admin Mode):_
+_In Router CLI (Admin Mode):_
 
 **no shutdown :** enables interface to allow connections and pass traffic
 
