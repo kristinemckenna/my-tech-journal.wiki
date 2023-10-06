@@ -9,11 +9,12 @@ _In Router CLI:_
 
 # Important Steps/Reminders
 
-Shut off routers to add serial ports. Turn the routers back on and connect them using the red Serial DCE cable. This is for router-router connections. Be sure to use the command "no shutdown" for ALL ports including the serial connections. Serial connections have their own subnet and IP addresses.
-
-For router-switch connections, use the copper straight-through cable and connect them using Gigabit ports.
-
-Configure the RIP in the routers in order to assure that the subnets can communicate with each other. This can be done in either the RIP section in the Config tab, or using CLI commands. In this lab, we used 192.168.1.0 as the over-arching network.                                                            
+- Shut off routers to add serial ports
+- Turn the routers back on and connect them using the red Serial DCE cable - this cable is for router-router connections
+- Be sure to use the command "no shutdown" for ALL ports including the serial connections
+- Serial connections have their own subnet and IP addresses
+- For router-switch connections, use the copper straight-through cable and connect them using Gigabit ports.
+- Configure the RIP in the routers in order to assure that the subnets can communicate with each other - this can be done in either the RIP section in the Config tab, or using CLI commands. In this lab, we used 192.168.1.0 as the over-arching network.                                                            
 
 ### **Subnetting Steps:**
 
