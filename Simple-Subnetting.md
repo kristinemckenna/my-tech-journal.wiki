@@ -262,3 +262,79 @@ Private IP addresses can be resolved by local DNS servers, enabling efficient co
 Address Conflicts:
 
 Private IP address ranges are meant for internal use, so they should not conflict with public IP addresses. Using them for public internet services may result in addressing conflicts.
+
+# Binary
+
+Calculating network IPs, subnet masks, and other network-related values in binary involves converting between decimal and binary notation. To perform these calculations, follow these general steps:
+
+Understand the Binary Notation:
+
+Know that binary uses a base-2 numbering system, where each digit represents a power of 2 (e.g., 2^0, 2^1, 2^2, etc.).
+Convert Decimal to Binary:
+
+To convert a decimal number to binary, use the process of successive division by 2, recording the remainders as binary digits. For example, to convert decimal 192 to binary:
+192 ÷ 2 = 96 (with a remainder of 0)
+96 ÷ 2 = 48 (remainder 0)
+48 ÷ 2 = 24 (remainder 0)
+24 ÷ 2 = 12 (remainder 0)
+12 ÷ 2 = 6 (remainder 0)
+6 ÷ 2 = 3 (remainder 0)
+3 ÷ 2 = 1 (remainder 1)
+1 ÷ 2 = 0 (remainder 1)
+Read the binary digits from bottom to top, giving you the binary representation: 11000000.
+Convert Binary to Decimal:
+
+To convert a binary number to decimal, sum the values of the binary digits where there's a '1.' For example, the binary 11000000:
+1 * 2^7 + 1 * 2^6 = 128 + 64 = 192 (in decimal).
+Subnet Masks:
+
+Subnet masks define the network and host portions of an IP address. In binary, a subnet mask will have consecutive 1s in the network portion followed by consecutive 0s in the host portion. For example, a subnet mask of /24 in CIDR notation would be represented as "11111111.11111111.11111111.00000000" in binary, which equals 255.255.255.0 in decimal.
+Network Addresses:
+
+To calculate the network address within a subnet, apply the subnet mask using a bitwise AND operation to the IP address. For example, if you have IP address 192.168.1.25 and a subnet mask of 255.255.255.0, the network address is calculated as:
+11000000.10101000.00000001.00011001 (192.168.1.25 in binary)
+AND
+11111111.11111111.11111111.00000000 (255.255.255.0 in binary)
+Resulting in the network address: 11000000.10101000.00000001.00000000 (192.168.1.0 in decimal).
+Usable Host Range:
+
+To find the usable host range in a subnet, determine the first and last host addresses within the subnet by setting the host bits to 0 for the first address and to 1 for the last address.
+Binary Arithmetic for Subnetting:
+
+When subnetting, adjust the subnet mask in binary by borrowing bits from the host portion to create smaller subnets. This requires binary arithmetic for determining the new subnet sizes, subnet addresses, and usable host ranges.
+
+# Example of Subnetting Process
+
+Subnetting a network, such as 192.168.0.0, into five subnets with specific host requirements involves several steps. Here's an example of the subnetting process:
+
+Step 1: Determine the Required Subnet Sizes
+
+Before subnetting, identify the required subnet sizes based on the host requirements:
+
+Subnet 1: 30 hosts (2^5 - 2 = 30, as we subtract 2 for network and broadcast addresses).
+Subnet 2: 2 hosts (2^1 - 2 = 2).
+Subnet 3: 20 hosts (2^5 - 2 = 30, which is more than needed, but it's a good practice to use the next power of 2 to accommodate growth).
+Subnet 4: 10 hosts (2^4 - 2 = 14, rounded up to the next power of 2).
+Subnet 5: 15 hosts (2^4 - 2 = 14, rounded up to the next power of 2).
+Step 2: Determine the Number of Subnet Bits
+
+Next, determine how many bits are needed to represent the number of subnets required (in this case, 5 subnets). You can do this by finding the smallest power of 2 that's greater than or equal to 5, which is 8 (2^3). So, we need 3 bits for subnetting.
+
+Step 3: Create the Subnet Mask
+
+The subnet mask for the original network 192.168.0.0 is 255.255.255.0 (or /24 in CIDR notation). To create the subnet mask for the subnets, add the 3 subnet bits to it. This gives you a new subnet mask of 255.255.255.224 (or /27).
+
+Step 4: Find the New Subnet Ranges
+
+To find the new subnet ranges, you can increment the network addresses by the block size. In this case, each subnet has a block size of 32 (2^5). Starting with the original network address, 192.168.0.0:
+
+Subnet 1: 192.168.0.0 (with 30 hosts, so the usable host range is .1 to .30).
+Subnet 2: 192.168.0.32 (with 2 hosts, so the usable host range is .33 to .34).
+Subnet 3: 192.168.0.64 (with 20 hosts, so the usable host range is .65 to .94).
+Subnet 4: 192.168.0.96 (with 10 hosts, so the usable host range is .97 to .106).
+Subnet 5: 192.168.0.128 (with 15 hosts, so the usable host range is .129 to .142).
+Step 5: Configure Devices
+
+Finally, configure the devices within each subnet with IP addresses and subnet masks according to the subnet they belong to.
+
+This example demonstrates how to subnet the 192.168.0.0 network into five subnets, each with specific host requirements. The subnet sizes and addresses are calculated based on the given requirements and follow standard subnetting principles.
